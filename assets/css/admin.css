@@ -1,0 +1,67 @@
+/* Varly for WordPress: Settings → Varly. */
+.varly-wrap .varly-card {
+  max-width: 860px;
+  margin: 16px 0;
+  padding: 4px 20px 16px;
+  background: #fff;
+  border: 1px solid #c3c4c7;
+  border-radius: 4px;
+}
+
+.varly-wrap .varly-card h2 {
+  margin-top: 16px;
+}
+
+.varly-wrap .varly-inline-form {
+  display: inline-block;
+  margin: 0 8px 8px 0;
+}
+
+.varly-wrap .varly-actions {
+  margin-top: 8px;
+}
+
+.varly-wrap .varly-status-table th {
+  width: 140px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+
+.varly-wrap .varly-status-table td {
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+
+.varly-wrap .varly-status::before {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-right: 8px;
+  border-radius: 50%;
+  background: #8c8f94;
+  content: "";
+  vertical-align: 1px;
+}
+
+.varly-wrap .varly-status-ok::before {
+  background: #00a32a;
+}
+
+.varly-wrap .varly-status-warning::before {
+  background: #dba617;
+}
+
+.varly-wrap .varly-status-error::before {
+  background: #d63638;
+}
+
+.varly-wrap .varly-manual summary {
+  margin: 8px 0;
+  cursor: pointer;
+  color: #2271b1;
+}
+
+.varly-wrap .varly-help {
+  max-width: 860px;
+  color: #50575e;
+}
